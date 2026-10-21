@@ -1,0 +1,84 @@
+{
+  "environment": {
+    "node": "v26.12.0",
+    "v8": "14.6.202.34-node.39",
+    "cpu": "Apple M4",
+    "platform": "darwin arm64",
+    "date": "2026-10-21T15:28:06.150Z",
+    "runs": 10
+  },
+  "results": [
+    {
+      "key": "fibonacci",
+      "name": "Fibonacci rekursiv (n = 35)",
+      "focus": "Funktionsaufrufe",
+      "ms": {
+        "js": 48.649187499999954,
+        "wasm": 41.6705629999999,
+        "wasmUnchecked": 41.67791650000004
+      },
+      "sameResult": true,
+      "result": 9227465
+    },
+    {
+      "key": "countPrimes",
+      "name": "Primzahlsieb bis 10 Mio.",
+      "focus": "Schleifen, Speicherzugriffe",
+      "ms": {
+        "js": 24.243146000000024,
+        "wasm": 42.33827099999985,
+        "wasmUnchecked": 15.560521000000108
+      },
+      "sameResult": true,
+      "result": 664579
+    },
+    {
+      "key": "mandelbrot",
+      "name": "Mandelbrot 800 x 600",
+      "focus": "Gleitkomma-Rechnung",
+      "ms": {
+        "js": 103.84166649999997,
+        "wasm": 107.97185449999961,
+        "wasmUnchecked": 107.9381669999998
+      },
+      "sameResult": true,
+      "result": 54336362
+    },
+    {
+      "key": "matrixMultiply",
+      "name": "Matrixmultiplikation 300 x 300",
+      "focus": "Gleitkomma, Arrays",
+      "ms": {
+        "js": 24.11522950000017,
+        "wasm": 150.37731299999996,
+        "wasmUnchecked": 16.110187000000224
+      },
+      "sameResult": true,
+      "result": 47249550
+    },
+    {
+      "key": "collatzLongest",
+      "name": "Collatz bis 1 Mio.",
+      "focus": "64-Bit-Ganzzahlen",
+      "ms": {
+        "js": 1360.9292710000027,
+        "wasm": 114.29843749999782,
+        "wasmUnchecked": 113.726458000001
+      },
+      "sameResult": true,
+      "result": 837799
+    },
+    {
+      "key": "sumArray",
+      "name": "Array-Summe, 5 Mio. Werte",
+      "focus": "Datenübergabe JS zu Wasm",
+      "ms": {
+        "js": 2.790312500001164,
+        "wasm": 12.71887549999883,
+        "wasmUnchecked": 8.959917000001951
+      },
+      "sameResult": true,
+      "result": 356785714.28569305
+    }
+  ]
+}

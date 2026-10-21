@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import * as wasm from "../build/debug.js";
+import * as wasmUnchecked from "../build/unchecked.js";
 import * as js from "../js/benchmarks.js";
 
 describe("kleines Beispiel", () => {
@@ -37,7 +38,9 @@ describe("Wasm und JavaScript liefern dasselbe Ergebnis", () => {
   ];
   for (const [name, args] of cases) {
     it(name, () => {
-      assert.equal(wasm[name](...args), js[name](...args));
+      const expected = js[name](...args);
+      assert.equal(wasm[name](...args), expected);
+      assert.equal(wasmUnchecked[name](...args), expected);
     });
   }
 });
