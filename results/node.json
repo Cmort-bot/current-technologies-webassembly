@@ -4,7 +4,7 @@
     "v8": "14.6.202.34-node.39",
     "cpu": "Apple M4",
     "platform": "darwin arm64",
-    "date": "2026-10-21T15:28:06.150Z",
+    "date": "2026-10-21T15:52:30.096Z",
     "runs": 10
   },
   "results": [
@@ -13,9 +13,9 @@
       "name": "Fibonacci rekursiv (n = 35)",
       "focus": "Funktionsaufrufe",
       "ms": {
-        "js": 48.649187499999954,
-        "wasm": 41.6705629999999,
-        "wasmUnchecked": 41.67791650000004
+        "js": 48.995000000000005,
+        "wasm": 41.858937500000025,
+        "wasmUnchecked": 41.77597900000001
       },
       "sameResult": true,
       "result": 9227465
@@ -25,9 +25,9 @@
       "name": "Primzahlsieb bis 10 Mio.",
       "focus": "Schleifen, Speicherzugriffe",
       "ms": {
-        "js": 24.243146000000024,
-        "wasm": 42.33827099999985,
-        "wasmUnchecked": 15.560521000000108
+        "js": 23.95079100000021,
+        "wasm": 42.48089600000003,
+        "wasmUnchecked": 15.431208000000197
       },
       "sameResult": true,
       "result": 664579
@@ -37,9 +37,9 @@
       "name": "Mandelbrot 800 x 600",
       "focus": "Gleitkomma-Rechnung",
       "ms": {
-        "js": 103.84166649999997,
-        "wasm": 107.97185449999961,
-        "wasmUnchecked": 107.9381669999998
+        "js": 102.9369370000004,
+        "wasm": 107.37487499999997,
+        "wasmUnchecked": 107.56741649999958
       },
       "sameResult": true,
       "result": 54336362
@@ -49,9 +49,9 @@
       "name": "Matrixmultiplikation 300 x 300",
       "focus": "Gleitkomma, Arrays",
       "ms": {
-        "js": 24.11522950000017,
-        "wasm": 150.37731299999996,
-        "wasmUnchecked": 16.110187000000224
+        "js": 24.3045630000006,
+        "wasm": 146.52906250000024,
+        "wasmUnchecked": 16.07672950000051
       },
       "sameResult": true,
       "result": 47249550
@@ -61,9 +61,9 @@
       "name": "Collatz bis 1 Mio.",
       "focus": "64-Bit-Ganzzahlen",
       "ms": {
-        "js": 1360.9292710000027,
-        "wasm": 114.29843749999782,
-        "wasmUnchecked": 113.726458000001
+        "js": 1363.1824794999993,
+        "wasm": 115.04547900000034,
+        "wasmUnchecked": 114.28247949999968
       },
       "sameResult": true,
       "result": 837799
@@ -73,9 +73,9 @@
       "name": "Array-Summe, 5 Mio. Werte",
       "focus": "Datenübergabe JS zu Wasm",
       "ms": {
-        "js": 2.790312500001164,
-        "wasm": 12.71887549999883,
-        "wasmUnchecked": 8.959917000001951
+        "js": 2.7913954999985435,
+        "wasm": 12.684999999997672,
+        "wasmUnchecked": 8.797874999998385
       },
       "sameResult": true,
       "result": 356785714.28569305

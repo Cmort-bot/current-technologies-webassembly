@@ -13,4 +13,5 @@ export {
   matrixMultiply,
   collatzLongest,
   sumArray,
+  arrayLength,
 } from "./benchmarks";

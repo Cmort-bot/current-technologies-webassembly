@@ -13,7 +13,9 @@
     input { width: 80px; font: inherit; padding: 6px 8px; border: 1px solid #d0d4da; border-radius: 6px; }
     button { font: inherit; padding: 7px 14px; border: 0; border-radius: 6px; background: #2563eb; color: #fff; cursor: pointer; }
     button:disabled { background: #93a5c8; cursor: wait; }
+    .table-wrap { overflow-x: auto; }
     table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.95rem; }
+    th:first-child, td:first-child { min-width: 160px; }
     th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #eceef2; }
     td.num { text-align: right; font-variant-numeric: tabular-nums; }
     .muted { color: #6b7280; font-size: 0.9rem; }
@@ -37,12 +39,14 @@
       <h2>Laufzeitvergleich JavaScript und WebAssembly</h2>
       <p class="muted">Gleiche Algorithmen auf beiden Seiten, 5 Messungen pro Fall nach dem Aufwärmen, angezeigt wird der Median.</p>
       <button id="run">Benchmarks starten</button>
-      <table>
-        <thead>
-          <tr><th>Benchmark</th><th>JavaScript</th><th>Wasm</th><th>Wasm ohne Bounds-Checks</th></tr>
-        </thead>
-        <tbody id="results"></tbody>
-      </table>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Benchmark</th><th>JavaScript</th><th>Wasm</th><th>Wasm unchecked</th></tr>
+          </thead>
+          <tbody id="results"></tbody>
+        </table>
+      </div>
     </section>
   </main>
 
@@ -86,7 +90,7 @@
         const r = runCase(benchmark, { runs: 5 });
         const row = document.createElement("tr");
         row.append(
-          cell(r.name),
+          cell(r.sameResult ? r.name : `${r.name} (ACHTUNG: unterschiedliche Ergebnisse!)`, r.sameResult ? "" : "slower"),
           cell(`${r.ms.js.toFixed(1)} ms`, "num"),
           wasmCell(r.ms.js, r.ms.wasm),
           wasmCell(r.ms.js, r.ms.wasmUnchecked)

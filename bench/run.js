@@ -23,12 +23,12 @@ for (const benchmark of cases) {
   console.log(
     `${r.name.padEnd(32)} JS ${r.ms.js.toFixed(1).padStart(8)} ms` +
       `   Wasm ${r.ms.wasm.toFixed(1).padStart(8)} ms` +
-      `   ohne Checks ${r.ms.wasmUnchecked.toFixed(1).padStart(8)} ms` +
+      `   unchecked ${r.ms.wasmUnchecked.toFixed(1).padStart(8)} ms` +
       (r.sameResult ? "" : "   ACHTUNG: unterschiedliche Ergebnisse!")
   );
 }
 
-console.log("\n| Benchmark | Schwerpunkt | JavaScript | Wasm | Wasm ohne Bounds-Checks |");
+console.log("\n| Benchmark | Schwerpunkt | JavaScript | Wasm | Wasm unchecked |");
 console.log("|---|---|---:|---:|---:|");
 for (const r of results) {
   const wasm = `${r.ms.wasm.toFixed(1)} ms (${formatFactor(r.ms.js, r.ms.wasm)})`;

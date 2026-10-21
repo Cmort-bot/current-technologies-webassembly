@@ -7,7 +7,7 @@ import * as js from "../js/benchmarks.js";
 export const variants = [
   { id: "js", label: "JavaScript", module: js },
   { id: "wasm", label: "Wasm", module: wasm },
-  { id: "wasmUnchecked", label: "Wasm ohne Bounds-Checks", module: wasmUnchecked },
+  { id: "wasmUnchecked", label: "Wasm unchecked", module: wasmUnchecked },
 ];
 
 function makeValues(length) {
@@ -28,7 +28,7 @@ export const cases = [
   { key: "sumArray", name: "Array-Summe, 5 Mio. Werte", focus: "Datenübergabe JS zu Wasm", setup: () => [makeValues(5_000_000)] },
 ];
 
-function median(numbers) {
+export function median(numbers) {
   const sorted = [...numbers].sort((a, b) => a - b);
   const mid = sorted.length >> 1;
   return sorted.length % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2;

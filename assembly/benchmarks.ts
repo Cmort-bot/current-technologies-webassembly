@@ -99,3 +99,8 @@ export function sumArray(values: Float64Array): f64 {
   }
   return sum;
 }
+
+// Nur für den Zusatzversuch: rechnet nichts, misst also allein die Übergabe des Arrays
+export function arrayLength(values: Float64Array): i32 {
+  return values.length;
+}

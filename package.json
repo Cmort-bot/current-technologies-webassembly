@@ -9,7 +9,8 @@
     "asbuild": "npm run asbuild:debug && npm run asbuild:release && npm run asbuild:unchecked",
     "start": "serve -l 3000 .",
     "bench": "node bench/run.js",
-    "asbuild:unchecked": "asc assembly/index.ts --target unchecked"
+    "asbuild:unchecked": "asc assembly/index.ts --target unchecked",
+    "bench:extra": "node bench/extra.js"
   },
   "author": "Julian-Alexander Amort",
   "license": "ISC",
